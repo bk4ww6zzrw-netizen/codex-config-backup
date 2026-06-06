@@ -1,0 +1,26 @@
+﻿# 敏感文件 - 绝不提交
+auth.json
+cap_sid
+installation_id
+
+# 数据库文件
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# 会话和临时数据
+sessions/
+archived_sessions/
+.tmp/
+tmp/
+backups/
+computer-use/
+computer-use-turn-ended/
+process_manager/
+
+# 系统和缓存
+.sandbox/
+.sandbox-bin/
+.sandbox-secrets/
+vendor_imports/
+pets/

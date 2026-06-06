@@ -1,0 +1,22 @@
+model = "deepseek-v4-flash"
+model_provider = "custom"
+model_reasoning_effort = "medium"
+
+[model_providers.custom]
+name = "custom"
+wire_api = "responses"
+requires_openai_auth = true
+base_url = "http://127.0.0.1:57321/v1"
+
+[marketplaces.openai-bundled]
+last_updated = "2026-06-05T14:07:31Z"
+source_type = "local"
+source = '\\?\C:\Users\ZHU\.codex\.tmp\bundled-marketplaces\openai-bundled'
+
+[windows]
+sandbox = "elevated"
+
+[projects.'c:\users\zhu\documents\new project 2']
+trust_level = "trusted"
+
+[features]
